@@ -1,0 +1,28 @@
+# Welcome
+
+This wiki is a work-in-progress. The intent is to document all features of this package and to provide assistance in getting up and running with this bot framework.
+
+# Getting Started
+
+_coming soon_
+
+# Customization
+## Adding Custom Commands
+
+_coming soon_
+
+## Creating Custom Modules
+
+coming soon
+
+# API References
+
+## TwitchChatBot
+## TwitchChatBotModule
+## Error Codes
+## Event Priority
+## Moderation
+## Time
+## Functions
+
+_coming soon_
