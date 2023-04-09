@@ -12,9 +12,7 @@ _coming soon_
 
 [Adding Custom Commands](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Adding-Custom-Commands)
 
-## Creating Custom Modules
-
-coming soon
+[Creating Custom Modules](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Creating-Modules)
 
 # API References
 
