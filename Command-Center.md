@@ -39,7 +39,6 @@ _NOTE: either the `textOutput` or `parser` properties must be set for the comman
 To simply output text, just pass a key and description and the text to output.
 
 ```javascript
-...
 function ready()
 {
 	this.commandCenter.addCommand({
@@ -55,7 +54,6 @@ function ready()
 If you require some processing for your command, you can use a callback.
 
 ```javascript
-...
 function ready()
 {
 	this.commandCenter.addCommand({
@@ -82,7 +80,6 @@ function ready()
 In the previous example, input checking was done in our parser. However, if we use `inputRequired: true` we don't need to check (although it is a good idea, anyway.)
 
 ```javascript
-...
 function ready()
 {
 	this.commandCenter.addCommand({
