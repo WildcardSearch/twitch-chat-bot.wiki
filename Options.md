@@ -10,10 +10,10 @@ _an asterisk (*) indicates a required option property_
 | *`channel` | String | Twitch channel to join | *n/a* |
 | **personalization** |
 | `displayName` | String | properly capitilized bot name | `"TwitchChatBot by WildcardSearch"` |
-| `version` | String | the version number of your implementation | DEFAULT_INSTANCE_VERSION ("1.0.0") |
+| `version` | String | the version number of your implementation | DEFAULT_INSTANCE_VERSION `"1.0.0"` |
 | **subCheck** |
 | `maxAttempts` | Number | maximum amount of attempts at ascertaining subbed status before giving up | `10` |
-| `delay` | Number | the maximum amount of time, in milliseconds to wait before retrying the sub check | `3000` (3s/3000ms) |
+| `delay` | Number | the maximum amount of time, in milliseconds to wait before retrying the sub check | `3000` (3s/3,000ms) |
 | `decay` | Number | the multiplier used to extend the delay after every fail (0 = no decay) | `1.1` |
 | **database** |
 | *`type` | String | the type of database to use | `"JSON"` |
@@ -38,7 +38,7 @@ WINDOWS USERS NOTE: if you get permissions errors, run node as administrator —
 | **messaging** |
 | `cooldown` | Number | minimum time to wait between messages to chat | MESSAGING_COOLDOWN |
 | **currency** |
-| `type` | Null/String | specify the currency system | null |
+| `type` | Null/String | specify the currency system | `null` |
 | `implementation` | Null/Object | pass the fully configured currency system implementation | `null` |
 | **timer** |
 | `livetime` | Null/String/Number | instruct the bot when you plan to go live or to leave it alone | `null` |
@@ -52,7 +52,7 @@ WINDOWS USERS NOTE: if you get permissions errors, run node as administrator —
 | `blockBots` | Boolean | block known bots from participatin in chat games or using commands | `true` |
 | `blockStreamer` | Boolean | block the broadcaster from inadvertently stealing a prize from the viewers | `true` |
 | **moderation** |
-| `globalCooldown` | Number | minimum time between chat commands | `5000` (5s/5000ms) |
+| `globalCooldown` | Number | minimum time between chat commands | `5000` (5s/5,000ms) |
 | `warningsTillBlock` | Number | amount of warnings before blocking a user | `3` |
 | `warningsTillTimeout` | Number | amount of warnings before timing out a user | `5` |
 | `warningsTillBan` | Number | amount of warnings before banning a user | `7` |
