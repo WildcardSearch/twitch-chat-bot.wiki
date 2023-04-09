@@ -7,6 +7,9 @@ This wiki is a work-in-progress. The intent is to document all features of this 
 _coming soon_
 
 # Customization
+
+[Initialization Options](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Options)
+
 ## Adding Custom Commands
 
 _coming soon_
