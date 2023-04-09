@@ -55,5 +55,5 @@ class ModuleName_TwitchChatBotModule extends TwitchChatBotModule
 }
 ```
 
-## See: commandCenter.addCommand() _coming soon_
-## See: command parser arguments _coming soon_
+## See: [commandCenter.addCommand()](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Command-Center#add-command)
+## See: [Command Options](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Command-Center#properties-1)
