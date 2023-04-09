@@ -25,7 +25,7 @@ _an asterisk (*) indicates a required command property_
 | `description` | String | short description |
 | `aliases` | Array | all commands names in array are replaced by `key` on parse |
 | `shortcuts` | Array | array of Objects containing keys and expansions to be done on parse |
-| `parser` | Function | parser callback handles command and receives info as argument Object |
+| `parser` | Function | parser callback handles command and receives [info as argument Object](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Command-Parser-Arguments) |
 | `inputRequired` | Boolean | if true, lack of input will result in command abort and error message display |
 | `inputErrorMessage` | String | message to display on error - if blank will use generic error message |
 | `textOutput` | String | If present, parser is ignored and value is output to chat |
