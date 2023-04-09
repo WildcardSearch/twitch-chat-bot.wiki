@@ -36,7 +36,7 @@ _an asterisk (*) indicates a required command property_
 | *`key` | String | the command name |
 | `description` | String | short description |
 | `aliases` | Array | all commands names in array are replaced by `key` on parse |
-| `shortcuts` | Array | array of Objects containing keys and expansions to done on parse |
+| `shortcuts` | Array | array of Objects containing keys and expansions to be done on parse |
 | `parser` | Function | parser callback handles command and receives info as argument Object |
 | `inputRequired` | Boolean | if true, lack of input will result in command abort and error message display |
 | `inputErrorMessage` | String | message to display on error - if blank will use generic error message |
