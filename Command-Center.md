@@ -152,5 +152,6 @@ function ready()
 }
 ```
 
-## See Parser Arguments
-_coming soon_
+## See Parser Arguments Reference
+
+[Parser Arguments](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Command-Parser-Arguments)
