@@ -10,9 +10,7 @@ _coming soon_
 
 [Initialization Options](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Options)
 
-## Adding Custom Commands
-
-_coming soon_
+[Adding Custom Commands](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Adding-Custom-Commands)
 
 ## Creating Custom Modules
 
