@@ -17,13 +17,15 @@ _none_
 
 # Methods
 
+## Add Command
+
 `addCommand` - deploy a new chat command
 
-## Expected Argument
+### Expected Argument
 
 `command` - Object
 
-### Properties
+#### Properties
 
 _an asterisk (*) indicates a required command property_
 
