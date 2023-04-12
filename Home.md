@@ -62,7 +62,7 @@ main();
 
 # API References
 
-## TwitchChatBot
+## [TwitchChatBot](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Reference-TwitchChatBot)
 ## TwitchChatBotModule
 ## Error Codes
 ## Event Priority
