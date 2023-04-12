@@ -64,7 +64,7 @@ function ready()
 
 			if (options.msgPieces.length > 1 &&
 				typeof options.msgPieces[1] === "string" &&
-				options.msgPieces[1].length > 0 ) {
+				options.msgPieces[1].length > 0) {
 				options.msgPieces.shift();
 				message = options.msgPieces.join(" ");
 			}
