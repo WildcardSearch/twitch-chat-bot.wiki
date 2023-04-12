@@ -162,7 +162,7 @@ main();
 
 When you register a module, it is then put into a queue and sorted by priority. You can adjust the priority of your module by passing a priority to `TwitchChatBot.registerModule`
 
-You may also choose to run your module in debug mode. You can do that by registering and applying settings:
+You may also choose to run your module in debug mode. You can do that by passing a third, `Boolean` argument to the `registerModule` method. When passed `true`, your module's `this.forceDebug` property will be set to true and can be reacted to.
 
 ```javascript
 const {
@@ -195,5 +195,3 @@ function init()
 
 main();
 ```
-
-Once done, your module's `this.forceDebug` property will be set to true and can react to that.
