@@ -14,7 +14,7 @@ _an asterisk (*) indicates a required option property_
 | **subCheck** |
 | `maxAttempts` | Number | maximum amount of attempts at ascertaining subbed status before giving up | `10` |
 | `delay` | Number | the maximum amount of time, in milliseconds to wait before retrying the sub check | `3000` (3s/3,000ms) |
-| `decay` | Number | the multiplier used to extend the delay after every fail (0 = no decay) | `1.1` |
+| `decay` | Number | the multiplier used to extend the delay after every fail (1 = no decay) | `1.1` |
 | **database** |
 | *`type` | String | the type of database to use | `"JSON"` |
 | *`table` | String | the name of the database table used to track streams | `"streams"` |
