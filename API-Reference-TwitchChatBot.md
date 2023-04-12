@@ -75,11 +75,17 @@ NOTE: The `fireEvent` method accepts a second argument, so that the firing code 
 
 To provide access to a few private properties of `TwitchChatBot`, getter functions are provided to grab the current value.
 
-| Name | Description |
-| :--- | :--- |
-| `isValid` | returns `this.#valid` |
-| `isConnected` | returns `this.#connected |
-| `isSubbed` | returns `this.#subbed` |
+### `TwitchChatBot.isValid`
+
+returns `this.#valid`
+
+### `TwitchChatBot.isConnected`
+
+returns `this.#connected
+
+### `TwitchChatBot.isSubbed`
+
+returns `this.#subbed`
 
 ## Logging & Errors
 
