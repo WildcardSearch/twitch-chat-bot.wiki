@@ -81,7 +81,7 @@ returns `this.#valid`
 
 ### `TwitchChatBot.isConnected`
 
-returns `this.#connected
+returns `this.#connected`
 
 ### `TwitchChatBot.isSubbed`
 
