@@ -1,0 +1,98 @@
+# Description
+
+`TwitchChatBot` is the base upon which we can build a customized bot to behave as we prefer. This is a list of components of the core class that are available to the implementation.
+
+# Properties
+
+See: [TwitchChatBot Properties](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Reference-TwitchChatBot-Properties)
+
+# Methods
+
+This is a list of all of the available methods to the implementation. Internal methods that are not intended for use externally, are not included because they may become private methods before stable release and should not be relied upon.
+
+## Events
+
+Several default events are available in the core, such as `chat` and `connect` that allow the implementation to customize behavior and add new functionality to the bot. Attach a listener to an event and execute code that makes you shine. Easy-peasy.
+
+### `TwitchChatBot.on`
+
+Use the `on` method to attach listeners to events:
+
+```javascript
+myBot.on("event", myFunction);
+```
+
+### `TwitchChatBot.off`
+
+To remove the listener, use `off`:
+
+```javascript
+myBot.off("event", myFunction);
+```
+
+NOTE: If you have altered the bindings of your function, and you plan to use the `off` method, you will need to retain a copy of the bound function and use it in the bot's `on` and `off` methods. This is intended and emulates the behavior of `Node.Events.EventEmitter`
+
+An example inside a custom Module:
+```javascript
+...
+this.boundChatHandler = this.chatHandler.bind(this);
+
+this.bot.on("chat", this.boundChatHandler);
+...
+this.bot.off("chat", this.boundChatHandler);
+...
+```
+
+### Creating New Events
+
+It is easy to create new events that will be shared, project-wide. Other code can attach a listener and react to your custom events.
+
+```javascript
+myBot.registerEvent("myevent");
+```
+
+If your event can only happen once, declare it as `onetimeonly`:
+
+```javascript
+myBot.registerEvent("myevent", true);
+```
+
+Once the event has been registered, code from any module can react to this event.
+
+NOTE: Priority is flat for external module loading, unless you specify priority in `TwitchChatBot.registerModule`. So, if you have code or modules that will depend on your event, then you must prioritize the event creation either through logical sequence or passing a priority value to `TwitchChatBot.registerModule` to ensure that the event is created before your other modules attempt to register listeners for the custom event.
+
+### Firing Custom Events
+
+Once you have registered your custom event, you will need to detect when conditions are met and then use `TwitchBotModule.fireEvent` to allow any listeners to handle the event.
+
+```javascript
+this.bot.fireEvent("myevent");
+```
+
+NOTE: The `fireEvent` method accepts a second argument, so that the firing code can pass an arguments Object or an Array of arguments to pass to the event handlers. Use `fireEvent("myevent", [ 1, 2 ,3 ] )` to send those values to every handler on the list.
+
+## Getters
+
+To provide access to a few private properties of `TwitchChatBot`, getter functions are provided to grab the current value.
+
+| Name | Description |
+| :--- | :--- |
+| `isValid` | returns `this.#valid` |
+| `isConnected` | returns `this.#connected |
+| `isSubbed` | returns `this.#subbed` |
+
+## Logging & Errors
+
+In order to allow the implementation to control the volume of logging and error reporting, an internal logger is included that respects the options set by the implementation.
+
+### Logging
+
+To log information, just pass as many arguments as you like to `TwitchChatBot.log`
+
+```javascript
+this.bot.log(info, data, stuff, ...);
+```
+
+### Error Handling
+
+Error handling is currently only done, internally, using a stored list of codes. In future versions, the implementation will be able to introduce new error codes with corresponding messages and maps.
