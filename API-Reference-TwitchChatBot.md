@@ -19,7 +19,7 @@ Several default events are available in the core, such as `chat` and `connect` t
 Use the `on` method to attach listeners to events:
 
 ```javascript
-myBot.on("event", myFunction);
+this.bot.on("event", myFunction);
 ```
 
 ### `TwitchChatBot.off`
@@ -27,7 +27,7 @@ myBot.on("event", myFunction);
 To remove the listener, use `off`:
 
 ```javascript
-myBot.off("event", myFunction);
+this.bot.off("event", myFunction);
 ```
 
 NOTE: If you have altered the bindings of your function, and you plan to use the `off` method, you will need to retain a copy of the bound function and use it in the bot's `on` and `off` methods. This is intended and emulates the behavior of `Node.Events.EventEmitter`
@@ -48,13 +48,13 @@ this.bot.off("chat", this.boundChatHandler);
 It is easy to create new events that will be shared, project-wide. Other code can attach a listener and react to your custom events.
 
 ```javascript
-myBot.registerEvent("myevent");
+this.bot.registerEvent("myevent");
 ```
 
 If your event can only happen once, declare it as `onetimeonly`:
 
 ```javascript
-myBot.registerEvent("myevent", true);
+this.bot.registerEvent("myevent", true);
 ```
 
 Once the event has been registered, code from any module can react to this event.
