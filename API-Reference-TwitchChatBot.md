@@ -43,7 +43,7 @@ this.bot.off("chat", this.boundChatHandler);
 ...
 ```
 
-### Creating New Events
+### `TwitchChatBot.registerEvent`
 
 It is easy to create new events that will be shared, project-wide. Other code can attach a listener and react to your custom events.
 
@@ -61,7 +61,7 @@ Once the event has been registered, code from any module can react to this event
 
 NOTE: Priority is flat for external module loading, unless you specify priority in `TwitchChatBot.registerModule`. So, if you have code or modules that will depend on your event, then you must prioritize the event creation either through logical sequence or passing a priority value to `TwitchChatBot.registerModule` to ensure that the event is created before your other modules attempt to register listeners for the custom event.
 
-### Firing Custom Events
+### `TwitchChatBot.fireEvent`
 
 Once you have registered your custom event, you will need to detect when conditions are met and then use `TwitchBotModule.fireEvent` to allow any listeners to handle the event.
 
@@ -85,7 +85,7 @@ To provide access to a few private properties of `TwitchChatBot`, getter functio
 
 In order to allow the implementation to control the volume of logging and error reporting, an internal logger is included that respects the options set by the implementation.
 
-### Logging
+### `TwitchChatBot.log`
 
 To log information, just pass as many arguments as you like to `TwitchChatBot.log`
 
@@ -93,6 +93,6 @@ To log information, just pass as many arguments as you like to `TwitchChatBot.lo
 this.bot.log(info, data, stuff, ...);
 ```
 
-### Error Handling
+### `TwitchChatBot.error`
 
 Error handling is currently only done, internally, using a stored list of codes. In future versions, the implementation will be able to introduce new error codes with corresponding messages and maps.
