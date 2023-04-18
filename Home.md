@@ -67,7 +67,7 @@ main();
 ## [Error Codes](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Error-Codes)
 ## [Event Priorities](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Event-Priorities)
 ## [Moderation](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Moderation)
-## Time
+## [Time](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Time)
 ## Functions
 
 _coming soon_
