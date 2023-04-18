@@ -66,7 +66,7 @@ main();
 ## [TwitchChatBotModule](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Reference-TwitchChatBotModule)
 ## [Error Codes](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Error-Codes)
 ## [Event Priorities](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Event-Priorities)
-## Moderation
+## [Moderation](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Moderation)
 ## Time
 ## Functions
 
