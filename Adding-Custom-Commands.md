@@ -1,4 +1,6 @@
-Commands must be added ***after*** the `ready` event has fired. When added in a `TwitchChatBotModule`, in most cases, they should be added in that module's `init` method (which happens after the internal modules have responded to the `initialized` event.)
+Commands must be added ***after*** the `commandCenter` module has been initialized.
+
+When added in a `TwitchChatBotModule`, the module's `init` method is not called until after the internal modules (including `commandCenter`) have responded to the `initialized` event.
 
 When commands are added through attaching an event handler, outside of a `TwitchChatBotModule`, they must be added ***after*** the `ready` event has been fired because that is the only way to ensure that the `commandCenter` internal module is initialized and ready to accept new commands.
 
