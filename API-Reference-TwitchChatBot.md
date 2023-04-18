@@ -24,7 +24,7 @@ NOTE: Properties that are prepended with a hash symbol (#) are private propertie
 | `username` |  bot username (lowercase) | `null` |
 | `#oauth` |  OAuth String | `null` |
 | Sub Check |
-| `#subChecks` |  How many times to try the initial sub check | `1` |
+| `#subChecks` |  How many times to try the initial sub check | `10` |
 | `#subCheckWait` |  If the sub check fails, how long to wait before trying, again? | `SUB_CHECK_DEFAULT_RETRY_DELAY` |
 | Events |
 | `#eventList` |  Array - all events | `[]` |
