@@ -1,6 +1,6 @@
 This is an automatically generated list of all existing internal error codes.
 
-| Constant/Category | Description | Value |
+| **Constant/Category** | **Description** | **Value** |
 | :--- | :--- | ---: |
 | **General** |
 | `ERROR_INVALID_CREDENTIALS` | *General: Invalid or missing credentials.* | `1000` |
