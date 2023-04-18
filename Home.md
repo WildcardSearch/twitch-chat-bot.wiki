@@ -68,6 +68,4 @@ main();
 ## [Event Priorities](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Event-Priorities)
 ## [Moderation](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Moderation)
 ## [Time](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Time)
-## Functions
-
-_coming soon_
+## [Functions](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Functions)
