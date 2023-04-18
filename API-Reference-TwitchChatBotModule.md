@@ -30,3 +30,7 @@ The `TwitchBotModule` class is designed to afford separation for individually re
 # Methods
 
 _none_
+
+# See Also
+
+## [Creating Custom Modules](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Creating-Modules)
