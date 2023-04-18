@@ -1,6 +1,10 @@
-Commands can be added in two ways:
+Commands must be added ***after*** the `ready` event has fired. When added in a `TwitchChatBotModule`, in most cases, they should be added in that module's `init` method (which happens after the internal modules have responded to the `initialized` event.)
 
-1. By attaching a handler to the `ready` event and accessing `addCommand()` via `this.commandCenter`
+When commands are added through attaching an event handler, outside of a `TwitchChatBotModule`, they must be added ***after*** the `ready` event has been fired because that is the only way to ensure that the `commandCenter` internal module is initialized and ready to accept new commands.
+
+# Using An Event
+
+You can add a command by  attaching a handler to the `ready` event and accessing `addCommand()` via `this.commandCenter`
 
 ```javascript
 const {
@@ -30,7 +34,9 @@ function ready()
 main();
 ```
 
-2. By invoking `addCommand()` through the module property `this.commandCenter` in the `init` method of your module.
+# Via A Custom Module
+
+You can add a command by invoking `addCommand()` through the module property `this.commandCenter` in the `init` method of your module.
 
 ```javascript
 const {
