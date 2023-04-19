@@ -56,6 +56,7 @@ _an asterisk (*) indicates a required option property_
 | `verboseLogging` | Boolean | log everything to console or stay silent (chat will still be logged to console) | `5` |
 | `forceDebug` | String\|Array | Boolean to enable/disable all module debugging; Array of Strings to enable debugging for a list of modules | `false` |
 | `permissions` | Array | permissions to add to the bot | `[]` |
+| `permissionOverrides` | Object | key:pair(s) indicating commands and their new `permissionLevel` values | `null` |
 
 # Notes
 
