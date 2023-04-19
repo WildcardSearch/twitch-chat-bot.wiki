@@ -26,8 +26,6 @@ _an asterisk (*) indicates a required option property_
 | *`user` | String | the MySQL user name | *n/a* |
 | *`password` | String | the MySQL password | *n/a* |
 | *`database` | String | the MySQL database to use | *n/a* |
-| Title/Category | Type | Description | Default |
-| :--- | :---: | :--- | ---: |
 | **messaging** |
 | `cooldown` | Number | minimum time to wait between messages to chat | MESSAGING_COOLDOWN |
 | **currency** |
