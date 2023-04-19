@@ -1,4 +1,6 @@
-**Initialization Options**
+# Initialization Options
+
+The following is a list of all the available options to use in customizing the implementation.
 
 _an asterisk (*) indicates a required option property_
 
@@ -24,15 +26,6 @@ _an asterisk (*) indicates a required option property_
 | *`user` | String | the MySQL user name | *n/a* |
 | *`password` | String | the MySQL password | *n/a* |
 | *`database` | String | the MySQL database to use | *n/a* |
-
-**NOTE:**
-
-For MySQL database, creation of the named database is on the end-user, but all other elements will be installed programmatically.
-
-JSON is easy-peazy, no credentials required. Just pass a valid path.
-
-WINDOWS USERS NOTE: if you get permissions errors, run node as administrator — if using a dev environment (eg. Visual Studio Code), you will need to run it as administrator, as well.
-
 | Title/Category | Type | Description | Default |
 | :--- | :---: | :--- | ---: |
 | **messaging** |
@@ -65,3 +58,14 @@ WINDOWS USERS NOTE: if you get permissions errors, run node as administrator —
 | `verboseLogging` | Boolean | log everything to console or stay silent (chat will still be logged to console) | `5` |
 | `forceDebug` | String\|Array | Boolean to enable/disable all module debugging; Array of Strings to enable debugging for a list of modules | `false` |
 | `permissions` | Array | permissions to add to the bot | `[]` |
+
+# Notes
+
+## 1
+
+For MySQL database, creation of the named database is on the end-user, but all other elements will be installed programmatically.
+
+For JSON, no credentials required. Just pass a valid path.
+
+WINDOWS USERS NOTE: if you get permissions errors when using a JSON file-based database, run node as administrator — if using a dev environment (eg. Visual Studio Code), you will need to run it as administrator, as well.
+
