@@ -50,7 +50,7 @@ _an asterisk (*) indicates a required option property_
 | `cooldownBlockMatrix` | Object | a progressive list of block lengths for different warning levels | *complex* |
 | `cooldownTimeoutMatrix` | Object | a progressive list of timeout lengths for different warning levels | *complex* |
 | `permissions` | Number | give the bot permission to time out and ban BOT_MOD_PERMISSION_ACT or recommend those actions to mods BOT_MOD_PERMISSION_NOTIFY | `0` |
-| **Miscellenous** |
+| **Miscellaneous** |
 | `newStreamMaxDelay` | Number | maximum time to consider a stream current | `600000` (10m/600s/600,000ms) |
 | `verboseLogin` | Boolean | announce arrival in chat or stay silent | `true` |
 | `verboseLogging` | Boolean | log everything to console or stay silent (chat will still be logged to console) | `5` |
