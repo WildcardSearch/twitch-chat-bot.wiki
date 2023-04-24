@@ -65,6 +65,7 @@ main();
 ## [TwitchChatBot](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Reference-TwitchChatBot)
 ## [TwitchChatBotModule](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Reference-TwitchChatBotModule)
 ## [Error Codes](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Error-Codes)
+## [Warning Codes](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Warning-Codes)
 ## [Event Priorities](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Event-Priorities)
 ## [Moderation](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Moderation)
 ## [Time](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Time)
