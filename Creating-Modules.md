@@ -15,12 +15,6 @@ class My_TwitchChatBotModule extends TwitchChatBotModule
 
 	init()
 	{
-		this.commandCenter.addCommand({
-			// add commands, here
-		});
-		
-		// attach handlers to events
-		
 		// module initialization, here
 	}
 }
@@ -28,7 +22,7 @@ class My_TwitchChatBotModule extends TwitchChatBotModule
 
 # Installation
 
-Modules can install database columns to track data during the stream:
+Modules can install database columns to track data during the stream and/or define new errors:
 
 ```javascript
 const {
@@ -38,7 +32,7 @@ const {
 class My_TwitchChatBotModule extends TwitchChatBotModule
 {
 	id = "my_module";
-	
+
 	install()
 	{
 		this.db.registerField([{
@@ -48,22 +42,30 @@ class My_TwitchChatBotModule extends TwitchChatBotModule
 			key: "my_column2",
 			type: "json_a",
 		}]);
-	}
 
-	isInstalled()
-	{
-		return this.db.fieldExists("my_column1") === true &&
-			this.db.fieldExists("my_column2") === true;
+		// categories
+		this.errorHandler.registerCategories([{
+			key: "my-category",
+			title: "Command Center",
+		}]);
+
+		// warnings
+		this.errorHandler.registerWarnings([{
+			key: "WARNING_KEY_IN_CONSTANT_CASE_AND_STYLE",
+			message: "warning message to log",
+			category: "my-category",
+		}]);
+
+		// errors
+		this.errorHandler.registerCodes([{
+			key: "ERROR_KEY_IN_CONSTANT_CASE_AND_STYLE",
+			message: "error message to log",
+			category: "my-category",
+		}]);
 	}
 
 	init()
 	{
-		this.commandCenter.addCommand({
-			// add commands, here
-		});
-		
-		// attach handlers to events
-		
 		// module initialization, here
 	}
 }
@@ -93,7 +95,7 @@ const {
 class My_TwitchChatBotModule extends TwitchChatBotModule
 {
 	id = "my_module";
-	
+
 	init()
 	{
 		this.bot.on("chat", this.onChat.bind(this));
@@ -118,7 +120,7 @@ const {
 class My_TwitchChatBotModule extends TwitchChatBotModule
 {
 	id = "my_module";
-	
+
 	init()
 	{
 		this.myKey = "key";
