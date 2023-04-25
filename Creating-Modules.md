@@ -45,22 +45,22 @@ class My_TwitchChatBotModule extends TwitchChatBotModule
 
 		// categories
 		this.errorHandler.registerCategories([{
-			key: "my-category",
-			title: "Command Center",
+			key: "my-category-key",
+			title: "My Category Title",
 		}]);
 
 		// warnings
 		this.errorHandler.registerWarnings([{
 			key: "WARNING_KEY_IN_CONSTANT_CASE_AND_STYLE",
 			message: "warning message to log",
-			category: "my-category",
+			category: "my-category-key",
 		}]);
 
 		// errors
 		this.errorHandler.registerCodes([{
 			key: "ERROR_KEY_IN_CONSTANT_CASE_AND_STYLE",
 			message: "error message to log",
-			category: "my-category",
+			category: "my-category-key",
 		}]);
 	}
 
