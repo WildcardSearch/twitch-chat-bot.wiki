@@ -154,4 +154,4 @@ function ready()
 
 ## See Also
 
-[Parser Arguments Reference](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Command-Parser-Arguments)
+[Parser Arguments Reference](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Modules-Command-Center-Command-Parser-Arguments)

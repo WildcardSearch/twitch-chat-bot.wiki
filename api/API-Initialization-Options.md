@@ -67,4 +67,3 @@ For MySQL database, creation of the named database is on the end-user, but all o
 For JSON, no credentials required. Just pass a valid path.
 
 WINDOWS USERS NOTE: if you get permissions errors when using a JSON file-based database, run node as administrator — if using a dev environment (eg. Visual Studio Code), you will need to run it as administrator, as well.
-

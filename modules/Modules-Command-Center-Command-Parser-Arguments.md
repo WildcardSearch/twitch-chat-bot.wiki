@@ -19,4 +19,4 @@ The `parser` property of a command is a Function that handles parsing the comman
 **NOTE:** Neither `rUser` or `raUser` will return the user sending the command.
 **NOTE:** If there are no users to draw from for either inactive or active users, they will be set to `false`.
 
-## See [Command Center](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Command-Center)
+## See [Command Center](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Modules-Command-Center)

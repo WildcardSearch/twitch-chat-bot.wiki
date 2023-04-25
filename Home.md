@@ -54,7 +54,7 @@ main();
 
 # Customization
 
-[Initialization Options](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Reference-Initialization-Options)
+[Initialization Options](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Initialization-Options)
 
 [Adding Custom Commands](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Adding-Custom-Commands)
 
@@ -62,11 +62,11 @@ main();
 
 # API References
 
-## [TwitchChatBot](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Reference-TwitchChatBot)
-## [TwitchChatBotModule](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Reference-TwitchChatBotModule)
-## [Error Codes](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Reference-Error-Codes)
-## [Warning Codes](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Reference-Warning-Codes)
-## [Event Priorities](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Reference-Event-Priorities)
-## [Moderation](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Reference-Moderation)
-## [Time](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Reference-Time)
-## [Functions](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Reference-Functions)
+## [TwitchChatBot](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-TwitchChatBot)
+## [TwitchChatBotModule](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-TwitchChatBotModule)
+## [Error Codes](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Error-Codes)
+## [Warning Codes](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Warning-Codes)
+## [Event Priorities](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Event-Priorities)
+## [Moderation](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Moderation)
+## [Time](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Time)
+## [Functions](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Functions)
