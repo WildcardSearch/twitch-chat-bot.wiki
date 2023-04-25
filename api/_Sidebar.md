@@ -4,7 +4,7 @@
 
 [TwitchChatBotModule](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-TwitchChatBotModule)
 
-[Error Codes](https://github.com/WildcardSearch/API-twitch-chat-bot/wiki/Error-Codes)
+[Error Codes](https://github.com/WildcardSearch/API-twitch-chat-bot/wiki/API-Error-Codes)
 
 [Warning Codes](https://github.com/WildcardSearch/twitch-chat-bot/wiki/API-Warning-Codes)
 
