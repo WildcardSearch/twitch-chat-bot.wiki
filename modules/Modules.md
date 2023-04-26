@@ -2,9 +2,9 @@ The following is intended to be a reference of the module system and all of the 
 
 [Creating Modules](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Creating-Modules)
 
-[Command Center](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Modules-Block-List)
+[Block List](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Modules-Block-List)
 
 [Command Center](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Modules-Command-Center)
 
-[Command Center](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Modules-Dictionary)
+[Dictionary](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Modules-Dictionary)
 
