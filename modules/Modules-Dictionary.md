@@ -95,4 +95,4 @@ class My_TwitchChatBotModule extends TwitchChatBotModule
 
 Shortcut to `.get()` with second argument forced to `true`.
 
-`this.dictionary.get("key", true) === this.dictionary.getAll("key")
+`this.dictionary.get("key", true) === this.dictionary.getAll("key")`
