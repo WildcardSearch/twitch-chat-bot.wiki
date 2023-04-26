@@ -123,12 +123,19 @@ class My_TwitchChatBotModule extends TwitchChatBotModule
 
 	init()
 	{
+		// your internal variable
 		this.myKey = "key";
-		this.bot.registerGlobal( { key: "my_key", get: this.getMyKey.bind(this) } );
+
+		// register getter
+		this.bot.registerGlobal({
+			key: "my_key",
+			get: this.getMyKey.bind(this),
+		});
 	}
 
 	getMyKey()
 	{
+		// return the value
 		return this.myKey;
 	}
 }
@@ -143,7 +150,7 @@ const {
 	TwitchChatBot,
 } = require("twitch-chat-bot");
 
-const My_TwitchBotModule = require("./modules/my/my.js");
+const My_TwitchBotModule = require("./modules/my-module/my-module.js");
 
 function main()
 {
@@ -162,6 +169,8 @@ function init()
 main();
 ```
 
+## Debug Mode
+
 When you register a module, it is then put into a queue and sorted by priority. You can adjust the priority of your module by passing a priority to `TwitchChatBot.registerModule`
 
 You may also choose to run your module in debug mode. You can do that by passing a third, `Boolean` argument to the `registerModule` method. When passed `true`, your module's `this.forceDebug` property will be set to true and can be reacted to.
@@ -175,7 +184,7 @@ const {
 	EVENT_PRIORITY_DEFAULT, EVENT_PRIORITY_HIGH, EVENT_PRIORITY_EXTERNAL_MODULE_MAX,
 } = eventPriority;
 
-const My_TwitchBotModule = require("./modules/my/my.js");
+const My_TwitchBotModule = require("./modules/my-module/my-module.js");
 
 function main()
 {
