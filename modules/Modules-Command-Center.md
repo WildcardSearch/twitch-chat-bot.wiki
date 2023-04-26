@@ -1,4 +1,4 @@
-the `commandCenter` internal module serves to store, sort, permit, and parse commands, as well as providing an interface that allows extension.
+The `commandCenter` internal module serves to store, sort, permit, and parse commands, as well as providing an interface that allows extension.
 
 # Globals
 
