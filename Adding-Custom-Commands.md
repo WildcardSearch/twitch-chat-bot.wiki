@@ -65,5 +65,5 @@ class ModuleName_TwitchChatBotModule extends TwitchChatBotModule
 
 # See Also
 
-## [commandCenter.addCommand()](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Command-Center#add-command-method)
+## [commandCenter.addCommand()](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Modules-Command-Center#add-command-method)
 ## [Command Options](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Command-Center#expected-argument)
