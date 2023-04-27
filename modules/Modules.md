@@ -8,3 +8,10 @@ The following is intended to be a reference of the module system and all of the 
 
 [Dictionary](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Modules-Dictionary)
 
+[Message Queue](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Modules-Message-Queue)
+
+[Timer](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Modules-Timer)
+
+[User Tracker](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Modules-User-Tracker)
+
+
