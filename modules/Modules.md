@@ -1,6 +1,8 @@
 The following is intended to be a reference of the module system and all of the internal modules used in this package. (wip)
 
-[Creating Modules](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Creating-Modules)
+# Internal Modules
+
+Modules that are attached to the core instance are semantically identical to external modules, but are unique in that they have a place in the namespace of the bot instance.
 
 [Block List](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Modules-Block-List)
 
@@ -15,3 +17,6 @@ The following is intended to be a reference of the module system and all of the 
 [User Tracker](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Modules-User-Tracker)
 
 
+# External Modules
+
+[Creating Modules](https://github.com/WildcardSearch/twitch-chat-bot/wiki/Creating-Modules)
