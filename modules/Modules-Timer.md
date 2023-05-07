@@ -3,7 +3,7 @@ The `timer` internal module is primarily intended to track the time that the str
 You may set the stream to go live:
 - in `x` minutes from starting the bot up
 - at the top of the hour (eg. realTime = 5:30; output = 6:00)
-- at the bottom of the hour (eg. realTime = 6:05; output = 6:15)
+- at the bottom of the hour (eg. realTime = 6:05; output = 6:30)
 - at the next quarter hour (eg. realtime = 6:00; output = 6:15)
 
 # Globals
